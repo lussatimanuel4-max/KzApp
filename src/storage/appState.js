@@ -6,9 +6,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 const CHAVE_PERFIL_CRIADO = '@kzapp:profileCreated';
 const CHAVE_ONBOARDING_VISTO = '@kzapp:onboardingSeen';
 
-// ─────────────────────────────
-// VERIFICAR SE O PERFIL JÁ FOI CRIADO
-// ─────────────────────────────
+// VERIFICAR SE O PERFIL JÁ FOI CRIADO //
 export async function perfilFoiCriado() {
   try {
     const valor = await AsyncStorage.getItem(CHAVE_PERFIL_CRIADO);
@@ -19,9 +17,7 @@ export async function perfilFoiCriado() {
   }
 }
 
-// ─────────────────────────────
-// MARCAR PERFIL COMO CRIADO
-// ─────────────────────────────
+// MARCAR PERFIL COMO CRIADO //
 export async function marcarPerfilCriado() {
   try {
     await AsyncStorage.setItem(CHAVE_PERFIL_CRIADO, 'true');
@@ -32,9 +28,7 @@ export async function marcarPerfilCriado() {
   }
 }
 
-// ─────────────────────────────
-// VERIFICAR SE O ONBOARDING JÁ FOI VISTO
-// ─────────────────────────────
+// VERIFICAR SE O ONBOARDING JÁ FOI VISTO //
 export async function onboardingFoiVisto() {
   try {
     const valor = await AsyncStorage.getItem(CHAVE_ONBOARDING_VISTO);
@@ -45,9 +39,7 @@ export async function onboardingFoiVisto() {
   }
 }
 
-// ─────────────────────────────
-// MARCAR ONBOARDING COMO VISTO
-// ─────────────────────────────
+// MARCAR ONBOARDING COMO VISTO //
 export async function marcarOnboardingVisto() {
   try {
     await AsyncStorage.setItem(CHAVE_ONBOARDING_VISTO, 'true');
@@ -58,9 +50,7 @@ export async function marcarOnboardingVisto() {
   }
 }
 
-// ─────────────────────────────
-// RESET (apagar tudo — usado no "Apagar dados")
-// ─────────────────────────────
+// RESET (apagar tudo — usado no "Apagar dados") //
 export async function redefinirEstadoApp() {
   try {
     await AsyncStorage.removeItem(CHAVE_PERFIL_CRIADO);

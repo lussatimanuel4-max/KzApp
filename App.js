@@ -1,5 +1,5 @@
 // App.js
-// Entrada do KzApp — navegação completa com vibração (Dark Mode Fixo)
+// Entrada do KzApp...
 
 import React, { useEffect, useState } from 'react';
 import {
@@ -48,9 +48,7 @@ import {
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
 
-// ─────────────────────────────
 // FUNÇÕES DE VIBRAÇÃO
-// ─────────────────────────────
 function vibrarLeve() {
   Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
 }
@@ -59,9 +57,7 @@ function vibrarMedio() {
   Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
 }
 
-// ─────────────────────────────
 // TABS PRINCIPAIS (FLUTUANTE)
-// ─────────────────────────────
 function MainTabs({ onLogout, navigation }) {
   const insets = useSafeAreaInsets();
   const posicaoInferior = 0 + insets.bottom;
@@ -229,10 +225,7 @@ function MainStack({ onLogout }) {
     </Stack.Navigator>
   );
 }
-
-// ─────────────────────────────
 // CONTEÚDO INTERNO
-// ─────────────────────────────
 function AppContent() {
   const [carregando, setCarregando] = useState(true);
   const [fontesCarregadas, setFontesCarregadas] = useState(false);
@@ -318,10 +311,7 @@ function AppContent() {
     </View>
   );
 }
-
-// ─────────────────────────────
 // APP ROOT
-// ─────────────────────────────
 export default function App() {
   return (
     <ThemeProvider>

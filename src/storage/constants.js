@@ -1,9 +1,7 @@
 // src/storage/constants.js
 // Listas de opções para o registo do utilizador
 
-// ─────────────────────────────
-// PROVÍNCIAS DE ANGOLA (18)
-// ─────────────────────────────
+// PROVÍNCIAS DE ANGOLA (18) //
 export const PROVINCES = [
   'Bengo',
   'Benguela',
@@ -24,10 +22,7 @@ export const PROVINCES = [
   'Uíge',
   'Zaire',
 ];
-
-// ─────────────────────────────
-// CLASSES / ANOS
-// ─────────────────────────────
+// CLASSES / ANOS //
 export const SCHOOL_LEVELS = [
   '7ª classe',
   '8ª classe',
@@ -39,10 +34,7 @@ export const SCHOOL_LEVELS = [
   'Universidade',
   'Já terminei',
 ];
-
-// ─────────────────────────────
-// GÉNERO
-// ─────────────────────────────
+// GÉNERO //
 export const GENDERS = [
   { id: 'male', label: 'Homem' },
   { id: 'female', label: 'Mulher' },

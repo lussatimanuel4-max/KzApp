@@ -1,5 +1,5 @@
 // src/screens/ProfileScreen.js
-// Ecrã de perfil — estilo Silicon Valley
+// Ecrã de perfil...
 
 import React, { useState, useCallback } from 'react';
 import {

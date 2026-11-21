@@ -5,9 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const CHAVE_METAS = '@kzapp:goals';
 
-// ─────────────────────────────
-// LER TODAS AS METAS
-// ─────────────────────────────
+// LER TODAS AS METAS //
 export async function obterMetas() {
   try {
     const json = await AsyncStorage.getItem(CHAVE_METAS);
@@ -18,10 +16,7 @@ export async function obterMetas() {
     return [];
   }
 }
-
-// ─────────────────────────────
-// GUARDAR LISTA COMPLETA
-// ─────────────────────────────
+// GUARDAR LISTA COMPLETA //
 async function guardarTodas(metas) {
   try {
     await AsyncStorage.setItem(CHAVE_METAS, JSON.stringify(metas));
@@ -32,9 +27,7 @@ async function guardarTodas(metas) {
   }
 }
 
-// ─────────────────────────────
-// CRIAR NOVA META
-// ─────────────────────────────
+// CRIAR NOVA META //
 export async function adicionarMeta(meta) {
   try {
     const lista = await obterMetas();
@@ -57,9 +50,7 @@ export async function adicionarMeta(meta) {
   }
 }
 
-// ─────────────────────────────
-// ADICIONAR DINHEIRO A UMA META
-// ─────────────────────────────
+// ADICIONAR DINHEIRO A UMA META //
 export async function adicionarValorMeta(idMeta, valor) {
   try {
     const valorNumerico = Number(valor);
@@ -84,9 +75,7 @@ export async function adicionarValorMeta(idMeta, valor) {
   }
 }
 
-// ─────────────────────────────
-// LER UMA META PELO ID
-// ─────────────────────────────
+// LER UMA META PELO ID //
 export async function obterMetaPorId(idMeta) {
   try {
     const lista = await obterMetas();
@@ -97,9 +86,7 @@ export async function obterMetaPorId(idMeta) {
   }
 }
 
-// ─────────────────────────────
-// APAGAR META
-// ─────────────────────────────
+// APAGAR META //
 export async function apagarMeta(idMeta) {
   try {
     const lista = await obterMetas();
@@ -112,9 +99,7 @@ export async function apagarMeta(idMeta) {
   }
 }
 
-// ─────────────────────────────
-// APAGAR TODAS AS METAS
-// ─────────────────────────────
+// APAGAR TODAS AS METAS //
 export async function limparMetas() {
   try {
     await AsyncStorage.removeItem(CHAVE_METAS);

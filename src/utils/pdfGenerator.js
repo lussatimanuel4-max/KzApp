@@ -45,7 +45,7 @@ export async function gerarRelatorioMensal({
       const rotulo = tx.note || (eEntrada ? 'Recebi' : dadosCat ? dadosCat.label : 'Gastei');
       const dataStr = formatarData(tx.date || tx.createdAt);
       const sinal = eEntrada ? '+' : '-';
-      const cor = eEntrada ? '#00D2A0' : '#FF8A8A';
+      const cor = eEntrada ? '#02ddaa' : '#f87474';
 
       return `
       <div class="transaction-row">
@@ -82,7 +82,7 @@ export async function gerarRelatorioMensal({
         .summary-card .label { font-size: 12px; color: #A1A1A6; margin-bottom: 4px; }
         .summary-card .value { font-size: 20px; font-weight: 800; }
         .in { color: #00D2A0; }
-        .out { color: #FF8A8A; }
+        .out { color: #fc7171; }
         .section-title { font-size: 18px; font-weight: 800; margin-bottom: 16px; margin-top: 32px; }
         .category-row { display: flex; align-items: center; padding: 12px 16px; background-color: #1C1C1E; border-radius: 12px; margin-bottom: 8px; }
         .category-dot { width: 12px; height: 12px; border-radius: 6px; margin-right: 12px; }
@@ -139,7 +139,7 @@ export async function gerarRelatorioMensal({
     const mesStr = nomesMeses[monthIndex];
     const nomeFicheiro = `KwanzaApp_Relatorio_${mesStr}_${year}.pdf`;
     
-    // 3. Copiar para o novo caminho com o nome bonito (API Legacy)
+    // 3. Copiar para o novo caminho com o nome Personalizado (API Legacy)
     const novoUri = `${FileSystem.cacheDirectory}${nomeFicheiro}`;
     await FileSystem.copyAsync({ from: uri, to: novoUri });
 

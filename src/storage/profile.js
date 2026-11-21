@@ -5,9 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const CHAVE_PERFIL = '@kzapp:profile';
 
-// ─────────────────────────────
-// GUARDAR PERFIL
-// ─────────────────────────────
+// GUARDAR PERFIL //
 export async function guardarPerfil(perfil) {
   try {
     const dados = {
@@ -28,9 +26,7 @@ export async function guardarPerfil(perfil) {
   }
 }
 
-// ─────────────────────────────
-// LER PERFIL
-// ─────────────────────────────
+// LER PERFIL //
 export async function obterPerfil() {
   try {
     const json = await AsyncStorage.getItem(CHAVE_PERFIL);
@@ -42,9 +38,7 @@ export async function obterPerfil() {
   }
 }
 
-// ─────────────────────────────
-// ATUALIZAR NOME
-// ─────────────────────────────
+// ATUALIZAR NOME //
 export async function atualizarNomePerfil(novoNome) {
   try {
     const atual = await obterPerfil();
@@ -59,9 +53,7 @@ export async function atualizarNomePerfil(novoNome) {
   }
 }
 
-// ─────────────────────────────
-// ATUALIZAR CAMPO GENÉRICO
-// ─────────────────────────────
+// ATUALIZAR CAMPO GENÉRICO //
 export async function atualizarCampoPerfil(campo, valor) {
   try {
     const atual = await obterPerfil();
@@ -76,9 +68,7 @@ export async function atualizarCampoPerfil(campo, valor) {
   }
 }
 
-// ─────────────────────────────
-// APAGAR PERFIL
-// ─────────────────────────────
+// APAGAR PERFIL //
 export async function apagarPerfil() {
   try {
     await AsyncStorage.removeItem(CHAVE_PERFIL);

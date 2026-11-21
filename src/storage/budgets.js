@@ -7,9 +7,7 @@ import { CATEGORIES, obterCategoriaPorId } from '../utils/categories';
 
 const CHAVE_ORCAMENTOS = '@kzapp:budgets';
 
-// ─────────────────────────────
-// LER TODOS OS ORÇAMENTOS
-// ─────────────────────────────
+// LER TODOS OS ORÇAMENTOS //
 export async function obterOrcamentos() {
   try {
     const json = await AsyncStorage.getItem(CHAVE_ORCAMENTOS);
@@ -20,10 +18,7 @@ export async function obterOrcamentos() {
     return {};
   }
 }
-
-// ─────────────────────────────
-// GUARDAR LISTA COMPLETA
-// ─────────────────────────────
+// GUARDAR LISTA COMPLETA //
 async function guardarTodos(orcamentos) {
   try {
     await AsyncStorage.setItem(CHAVE_ORCAMENTOS, JSON.stringify(orcamentos));
@@ -33,10 +28,7 @@ async function guardarTodos(orcamentos) {
     return null;
   }
 }
-
-// ─────────────────────────────
-// DEFINIR ORÇAMENTO PARA UMA CATEGORIA
-// ─────────────────────────────
+// DEFINIR ORÇAMENTO PARA UMA CATEGORIA //
 export async function definirOrcamento(idCategoria, valor) {
   try {
     const orcamentos = await obterOrcamentos();
@@ -53,10 +45,7 @@ export async function definirOrcamento(idCategoria, valor) {
     return null;
   }
 }
-
-// ─────────────────────────────
-// LER ORÇAMENTO DE UMA CATEGORIA
-// ─────────────────────────────
+// LER ORÇAMENTO DE UMA CATEGORIA //
 export async function obterOrcamento(idCategoria) {
   try {
     const orcamentos = await obterOrcamentos();
@@ -66,10 +55,7 @@ export async function obterOrcamento(idCategoria) {
     return null;
   }
 }
-
-// ─────────────────────────────
-// APAGAR ORÇAMENTO DE UMA CATEGORIA
-// ─────────────────────────────
+// APAGAR ORÇAMENTO DE UMA CATEGORIA //
 export async function apagarOrcamento(idCategoria) {
   try {
     const orcamentos = await obterOrcamentos();
@@ -81,10 +67,7 @@ export async function apagarOrcamento(idCategoria) {
     return null;
   }
 }
-
-// ─────────────────────────────
-// APAGAR TODOS OS ORÇAMENTOS
-// ─────────────────────────────
+// APAGAR TODOS OS ORÇAMENTOS //
 export async function limparOrcamentos() {
   try {
     await AsyncStorage.removeItem(CHAVE_ORCAMENTOS);
@@ -94,8 +77,5 @@ export async function limparOrcamentos() {
     return false;
   }
 }
-
-// ─────────────────────────────
-// RE-EXPORTAR CATEGORIAS (para não quebrar o BudgetScreen antigo)
-// ─────────────────────────────
+// RE-EXPORTAR CATEGORIAS (para não quebrar o BudgetScreen antigo) //
 export { CATEGORIES, obterCategoriaPorId };

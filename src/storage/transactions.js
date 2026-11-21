@@ -5,9 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const CHAVE_TRANSACOES = '@kzapp:transactions';
 
-// ─────────────────────────────
-// LER TODAS AS TRANSAÇÕES
-// ─────────────────────────────
+// LER TODAS AS TRANSAÇÕES //
 export async function obterTransacoes() {
   try {
     const json = await AsyncStorage.getItem(CHAVE_TRANSACOES);
@@ -19,9 +17,7 @@ export async function obterTransacoes() {
   }
 }
 
-// ─────────────────────────────
-// GUARDAR LISTA COMPLETA (uso interno)
-// ─────────────────────────────
+// GUARDAR LISTA COMPLETA (uso interno) //
 async function guardarTodas(transacoes) {
   try {
     await AsyncStorage.setItem(CHAVE_TRANSACOES, JSON.stringify(transacoes));
@@ -32,9 +28,7 @@ async function guardarTodas(transacoes) {
   }
 }
 
-// ─────────────────────────────
-// ADICIONAR TRANSAÇÃO
-// ─────────────────────────────
+// ADICIONAR TRANSAÇÃO //
 export async function adicionarTransacao(transacao) {
   try {
     const lista = await obterTransacoes();
@@ -58,9 +52,7 @@ export async function adicionarTransacao(transacao) {
   }
 }
 
-// ─────────────────────────────
-// ATUALIZAR TRANSAÇÃO EXISTENTE
-// ─────────────────────────────
+// ATUALIZAR TRANSAÇÃO EXISTENTE //
 export async function atualizarTransacao(id, atualizacoes) {
   try {
     const lista = await obterTransacoes();
@@ -92,9 +84,7 @@ export async function atualizarTransacao(id, atualizacoes) {
   }
 }
 
-// ─────────────────────────────
-// LER UMA TRANSAÇÃO PELO ID
-// ─────────────────────────────
+// LER UMA TRANSAÇÃO PELO ID //
 export async function obterTransacaoPorId(id) {
   try {
     const lista = await obterTransacoes();
@@ -105,9 +95,7 @@ export async function obterTransacaoPorId(id) {
   }
 }
 
-// ─────────────────────────────
-// APAGAR TRANSAÇÃO
-// ─────────────────────────────
+// APAGAR TRANSAÇÃO //
 export async function apagarTransacao(id) {
   try {
     const lista = await obterTransacoes();
@@ -120,9 +108,7 @@ export async function apagarTransacao(id) {
   }
 }
 
-// ─────────────────────────────
-// APAGAR TODAS
-// ─────────────────────────────
+// APAGAR TODA //
 export async function limparTransacoes() {
   try {
     await AsyncStorage.removeItem(CHAVE_TRANSACOES);
@@ -133,9 +119,7 @@ export async function limparTransacoes() {
   }
 }
 
-// ─────────────────────────────
-// FILTRAR POR MÊS (YYYY-MM)
-// ─────────────────────────────
+// FILTRAR POR MÊS (YYYY-MM) //
 export async function obterTransacoesPorMes(anoMes) {
   try {
     const lista = await obterTransacoes();
@@ -150,9 +134,7 @@ export async function obterTransacoesPorMes(anoMes) {
   }
 }
 
-// ─────────────────────────────
-// FILTRAR POR TIPO
-// ─────────────────────────────
+// FILTRAR POR TIPO //
 export async function obterTransacoesPorTipo(tipo) {
   try {
     const lista = await obterTransacoes();

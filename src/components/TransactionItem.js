@@ -1,5 +1,5 @@
 // src/components/TransactionItem.js
-// Item individual de uma transação — estrutura da referência Silicon Valley
+// Item individual de uma transação...
 
 import React, { useRef, useEffect } from 'react';
 import {

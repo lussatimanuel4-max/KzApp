@@ -23,7 +23,7 @@ export default function CustomAlert({
 }) {
   const { colors } = useTheme();
 
-  // Se não houver botões, cria um botão "OK" por defeito
+  // Se não houver botões, cria um botão "OK" por defeito Ou Seja (By Default)
   const botoesAlerta = buttons.length > 0
     ? buttons
     : [{ text: 'OK', style: 'default' }];

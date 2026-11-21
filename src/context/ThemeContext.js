@@ -16,7 +16,8 @@ export function useTheme() {
 }
 
 export function ThemeProvider({ children }) {
-  // O tema agora é fixo (Dark). Não há estado, nem loading, nem toggle.
+  // O tema agora é fixo (Dark). Não há estado, nem loading, nem toggle...
+  // Esta é a primeira Update Da Upgrade...
   return (
     <ContextoTema.Provider value={{ colors, typography }}>
       {children}
