@@ -1,37 +1,37 @@
 ```markdown
 # KzApp — Gestão Financeira Offline
 
-**O teu dinheiro, as tuas regras. Sem internet.**
+O teu dinheiro, as tuas regras. Sem internet.
 
 ---
 
 ## Sobre o Projeto
 
-O **KzApp** (Kwanza App) é uma aplicação mobile de gestão financeira pessoal, desenhada especialmente para estudantes angolanos. O seu grande diferencial é ser **100% offline**, garantindo privacidade total e funcionamento mesmo em locais com internet instável.
+O KzApp (Kwanza App) é uma aplicação mobile de gestão financeira pessoal, desenhada especialmente para estudantes angolanos. O seu grande diferencial é ser **100% offline**, garantindo privacidade total e funcionamento mesmo em locais com internet instável.
 
 O objetivo é simples: ajudar o utilizador a controlar os seus ganhos e gastos de forma rápida, intuitiva e com um Design System premium (Dark Mode nativo e tipografia Inter).
 
 ### O Problema que Resolve
-- **Falta de controlo financeiro:** Muitos estudantes não sabem para onde vai o seu dinheiro.
-- **Dependência da internet:** As apps existentes exigem ligação constante, o que é um problema em Angola.
-- **Privacidade:** Os dados financeiros são sensíveis e não devem ser partilhados com terceiros.
+- Falta de controlo financeiro: Muitos estudantes não sabem para onde vai o seu dinheiro.
+- Dependência da internet: As apps existentes exigem ligação constante, o que é um problema em Angola.
+- Privacidade: Os dados financeiros são sensíveis e não devem ser partilhados com terceiros.
 
 ### A Solução
 Uma app que funciona como um "livro de contas digital", guardando tudo **apenas no telemóvel do utilizador**, sem servidores, sem APIs bancárias e sem anúncios.
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-- **100% Offline:** Todos os dados (perfil, transações, metas) são guardados localmente via `AsyncStorage`.
-- **Dark Mode Nativo:** Design System focado no modo escuro (preto puro e tons de cinza elevados).
-- **Registo de Transações:** Entradas (Recebi) e Saídas (Gastei) com categorias visuais.
-- **Histórico Inteligente:** Agrupamento por dia, filtros por tipo (Tudo/Recebi/Gastei) e filtro por mês.
-- **Análises Gráficas:** Gráficos interativos (Top 5 dias com mais gastos e Gastos por Categoria).
-- **Metas Financeiras:** Criação de objetivos de poupança e acompanhamento do progresso.
-- **Relatórios em PDF:** Geração de relatórios mensais com o resumo das transações.
-- **Sistema de Atualização Próprio:** Notificação de novas versões via GitHub Pages.
-- **Doações via Unitel Money:** Apoio ao desenvolvimento do projeto.
+- 100% Offline: Todos os dados (perfil, transações, metas) são guardados localmente via `AsyncStorage`.
+- Dark Mode Nativo: Design System focado no modo escuro (preto puro e tons de cinza elevados).
+- Registo de Transações: Entradas (Recebi) e Saídas (Gastei) com categorias visuais.
+- Histórico Inteligente: Agrupamento por dia, filtros por tipo (Tudo/Recebi/Gastei) e filtro por mês.
+- Análises Gráficas: Gráficos interativos (Top 5 dias com mais gastos e Gastos por Categoria).
+- Metas Financeiras: Criação de objetivos de poupança e acompanhamento do progresso.
+- Relatórios em PDF: Geração de relatórios mensais com o resumo das transações.
+- Sistema de Atualização Próprio: Notificação de novas versões via GitHub Pages.
+- Doações via Unitel Money: Apoio ao desenvolvimento do projeto.
 
 ---
 
@@ -39,14 +39,14 @@ Uma app que funciona como um "livro de contas digital", guardando tudo **apenas 
 
 | Camada | Tecnologia |
 | :--- | :--- |
-| **Framework** | React Native (Expo SDK 57) |
-| **Linguagem** | JavaScript (ES6+) |
-| **Navegação** | React Navigation v7 (Bottom Tabs + Native Stack) |
-| **Armazenamento** | `@react-native-async-storage/async-storage` |
-| **Gráficos** | `react-native-gifted-charts` + `react-native-svg` |
-| **Design** | Dark Mode, Fontes Inter, Ícones vetoriais |
-| **Documentos** | `expo-print` + `expo-sharing` + `expo-file-system` |
-| **Build** | EAS Build (APK Universal) |
+| Framework | React Native (Expo SDK 57) |
+| Linguagem | JavaScript (ES6+) |
+| Navegação | React Navigation v7 (Bottom Tabs + Native Stack) |
+| Armazenamento | `@react-native-async-storage/async-storage` |
+| Gráficos | `react-native-gifted-charts` + `react-native-svg` |
+| Design | Dark Mode, Fontes Inter, Ícones vetoriais |
+| Documento | `expo-print` + `expo-sharing` + `expo-file-system` |
+| Build | EAS Build (APK Universal) |
 
 ---
 
