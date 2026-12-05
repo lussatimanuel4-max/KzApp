@@ -1,5 +1,5 @@
 // src/components/BalanceCard.js
-// Card do saldo com gradiente
+// Card do saldo com gradiente...
 
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';

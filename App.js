@@ -190,9 +190,7 @@ function MainTabs({ onLogout, navigation }) {
   );
 }
 
-// ─────────────────────────────
-// STACK PRINCIPAL
-// ─────────────────────────────
+// STACK PRINCIPAL //
 function MainStack({ onLogout }) {
   return (
     <Stack.Navigator

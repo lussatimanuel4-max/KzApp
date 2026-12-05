@@ -149,7 +149,7 @@ export default function AboutScreen() {
               Versão
             </Text>
             <Text style={[styles.valorInfo, { color: colors.textoPrimario }]}>
-              5.1.4
+              5.1.5
             </Text>
           </View>
 

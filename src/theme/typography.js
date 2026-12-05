@@ -6,9 +6,7 @@ import { StyleSheet } from 'react-native';
 import { colors } from './colors';
 
 export const typography = StyleSheet.create({
-  // ─────────────────────────────
-  // TÍTULOS PRINCIPAIS (Inter ExtraBold)
-  // ─────────────────────────────
+  // TÍTULOS PRINCIPAIS (Inter ExtraBold)//
   h1: {
     fontFamily: 'InterExtraBold',
     fontSize: 32,
@@ -30,10 +28,7 @@ export const typography = StyleSheet.create({
     letterSpacing: -0.3,
     lineHeight: 28,
   },
-
-  // ─────────────────────────────
-  // TÍTULOS SECUNDÁRIOS (Inter Bold)
-  // ─────────────────────────────
+  // TÍTULOS SECUNDÁRIOS (Inter Bold) //
   titulo: {
     fontFamily: 'InterBold',
     fontSize: 17,
@@ -48,10 +43,7 @@ export const typography = StyleSheet.create({
     letterSpacing: -0.1,
     lineHeight: 20,
   },
-
-  // ─────────────────────────────
-  // CORPO DE TEXTO (Inter Regular)
-  // ─────────────────────────────
+  // CORPO DE TEXTO (Inter Regular) //
   corpo: {
     fontFamily: 'InterRegular',
     fontSize: 15,
@@ -70,10 +62,7 @@ export const typography = StyleSheet.create({
     color: colors.textoClaro,
     lineHeight: 16,
   },
-
-  // ─────────────────────────────
-  // RÓTULOS (Inter Medium)
-  // ─────────────────────────────
+  // RÓTULOS (Inter Medium) //
   rotulo: {
     fontFamily: 'InterMedium',
     fontSize: 13,
@@ -86,10 +75,7 @@ export const typography = StyleSheet.create({
     color: colors.textoClaro,
     letterSpacing: 0.2,
   },
-
-  // ─────────────────────────────
-  // BOTÕES (Inter Bold)
-  // ─────────────────────────────
+  // BOTÕES (Inter Bold) //
   botao: {
     fontFamily: 'InterBold',
     fontSize: 16,
@@ -102,10 +88,7 @@ export const typography = StyleSheet.create({
     color: colors.branco,
     letterSpacing: 0.2,
   },
-
-  // ─────────────────────────────
-  // VALORES MONETÁRIOS (Inter ExtraBold)
-  // ─────────────────────────────
+  // VALORES MONETÁRIOS (Inter ExtraBold) //
   saldo: {
     fontFamily: 'InterExtraBold',
     fontSize: 32,

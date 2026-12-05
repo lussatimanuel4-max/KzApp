@@ -96,10 +96,7 @@ export const CATEGORIES = [
     image: require('../../assets/categories/ende.png'),
   },
 ];
-
-// ─────────────────────────────
-// OBTER CATEGORIA PELO ID
-// ─────────────────────────────
+// OBTER CATEGORIA PELO ID //
 export function obterCategoriaPorId(idCategoria) {
   return CATEGORIES.find((cat) => cat.id === idCategoria) || null;
 }

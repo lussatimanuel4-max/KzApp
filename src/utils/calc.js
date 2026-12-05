@@ -1,7 +1,5 @@
-
 // src/utils/calc.js
 // Funções de cálculo para o KzApp
-
 
 // SALDO TOTAL
 // Entradas - Saídas//
@@ -14,8 +12,6 @@ export function calcularSaldo(transacoes) {
     return tx.type === 'in' ? total + valor : total - valor;
   }, 0);
 }
-
- 
 // TOTAL DE ENTRADAS
 //
 export function calcularTotalEntradas(transacoes) {
@@ -26,9 +22,7 @@ export function calcularTotalEntradas(transacoes) {
     .reduce((total, tx) => total + (Number(tx.amount) || 0), 0);
 }
 
-
 // TOTAL DE SAÍDAS
-
 export function calcularTotalSaidas(transacoes) {
   if (!Array.isArray(transacoes)) return 0;
 
@@ -39,7 +33,6 @@ export function calcularTotalSaidas(transacoes) {
 
 // VARIAÇÃO DE HOJE
 // Entradas de hoje - Saídas de hoje
-
 export function calcularVariacaoHoje(transacoes) {
   if (!Array.isArray(transacoes)) return 0;
 
@@ -73,7 +66,6 @@ export function calcularGastoPorCategoria(transacoes, idCategoria) {
 
 // AGRUPAR TRANSAÇÕES POR DIA
 // Devolve: [{ dateKey, date, items }, ...]
-
 export function agruparTransacoesPorDia(transacoes) {
   if (!Array.isArray(transacoes) || transacoes.length === 0) return [];
 

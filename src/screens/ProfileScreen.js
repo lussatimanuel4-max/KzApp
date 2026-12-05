@@ -234,7 +234,7 @@ export default function ProfileScreen({ navigation, onLogout }) {
             >
               <Ionicons name="pencil-outline" size={14} color={colors.primaria} />
               <Text style={[styles.textoBotaoEditar, { color: colors.primaria }]}>
-                Editar perfil
+                Editar nome
               </Text>
             </TouchableOpacity>
           )}

@@ -5,9 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     calculateApkSize();
 });
 
-// ─────────────────────────────
-// CALCULAR TAMANHO DO APK
-// ─────────────────────────────
+// CALCULAR TAMANHO DO APK //
 function calculateApkSize() {
     const sizeElement = document.getElementById('apk-size');
     if (!sizeElement) return;
@@ -37,10 +35,7 @@ function downloadApp() {
         btn.style.opacity = '1';
     }, 3000);
 }
-
-// ─────────────────────────────
-// ABRIR IMAGEM EM TELA CHEIA
-// ─────────────────────────────
+// ABRIR IMAGEM EM TELA CHEIA //
 function openImage(element) {
     const imgSrc = element.querySelector('img').src;
     const viewer = document.getElementById('image-viewer');
@@ -49,10 +44,7 @@ function openImage(element) {
     expandedImg.src = imgSrc;
     viewer.classList.add('active');
 }
-
-// ─────────────────────────────
-// FECHAR IMAGEM EM TELA CHEIA
-// ─────────────────────────────
+// FECHAR IMAGEM EM TELA CHEIA //
 function closeImage() {
     const viewer = document.getElementById('image-viewer');
     viewer.classList.remove('active');
